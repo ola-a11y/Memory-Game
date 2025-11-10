@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory game</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='20' y='10' width='60' height='80' rx='10' fill='%236a11cb'/><text x='50' y='70' font-size='60' fill='%23fff' text-anchor='middle'>?</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="start-game-overlay" id="start-overlay">
+    <div class="start-game-popup">
+        <h2> Welcome to the memory game! </h2>
+        
+        <div class="start-form">
+            <div class="form-group">
+                <label for="name-input">What Is Your Name ?</label>
+                <input type="text" id="name-input" placeholder="Write your name here...">
+                <small class="error-message" id="name-error"></small>
+            </div>
+            
+            <div class="form-group">
+                <label for="attempts-input">What is the number of incorrect attempts?</label>
+                <input type="number" id="attempts-input" placeholder="(Example: 5)" min="1">
+                <small class="error-message" id="attempts-error"></small>
+            </div>
+            
+            <button class="start-now-button" id="start-now-btn">Start now!</button>
+        </div>
+    </div>
+</div>
+
+    <div class="control-buttons">
+        <span>Start Game</span>
+    </div>
+
+    <div class="info-container">
+        <div class="name">
+            Name: <span>Unknown</span>
+        </div>
+        <div class="allowed-tries">
+            Total attempts: <span>0</span>
+        </div>
+        <div class="tries">
+            Incorrect attempts: <span>0</span>
+        </div>
+    </div>
+
+    <div class="memory-game-blocks">
+        <div class="game-block" data-technology="angular">
+            <div class="face front"></div>
+            <div class="face back">
+                <img decoding="async" src="image/angular.svg" alt="Angular">
+            </div>
+        </div>
+        <div class="game-block" data-technology="angular">
+            <div class="face front"></div>
+            <div class="face back">
+                <img decoding="async" src="image/angular.svg" alt="Angular">
+            </div>
+        </div>
+
+        <div class="game-block" data-technology="bootstrap">
+            <div class="face front"></div>
+            <div class="face back">
+                <img decoding="async" src="image/bootstrap.svg" alt="Bootstrap">
+            </div>
+        </div>
+        <div class="game-block" data-technology="bootstrap">
+            <div class="face front"></div>
+            <div class="face back">
+                <img decoding="async" src="image/bootstrap.svg" alt="Bootstrap">
+            </div>
+        </div>
+
+        <div class="game-block" data-technology="css">
+            <div class="face front"></div>
+            <div class="face back">
+                <img decoding="async" src="image/css.svg" alt="CSS3">
+            </div>
+        </div>
+        <div class="game-block" data-technology="css">
+            <div class="face front"></div>
+            <div class="face back">
+                <img decoding="async" src="image/css.svg" alt="CSS3">
+            </div>
+        </div>
+
+        <div class="game-block" data-technology="react">
+            <div class="face front"></div>
+            <div class="face back">
+                <img decoding="async" src="image/react.svg" alt="react">
+            </div>
+        </div>
+        <div class="game-block" data-technology="react">
+            <div class="face front"></div>
+            <div class="face back">
+                <img decoding="async" src="image/react.svg" alt="react">
+            </div>
+        </div>
+
+        <div class="game-block" data-technology="html">
+            <div class="face front"></div>
+            <div class="face back">
+                <img decoding="async" src="image/html.svg" alt="html">
+            </div>
+        </div>
+        <div class="game-block" data-technology="html">
+            <div class="face front"></div>
+            <div class="face back">
+                <img decoding="async" src="image/html.svg" alt="html">
+            </div>
+        </div>
+
+        <div class="game-block" data-technology="javascript">
+            <div class="face front"></div>
+            <div class="face back">
+                <img decoding="async" src="image/javascript.svg" alt="javascript">
+            </div>
+        </div>
+        <div class="game-block" data-technology="javascript">
+            <div class="face front"></div>
+            <div class="face back">
+                <img decoding="async" src="image/javascript.svg" alt="javascript">
+            </div>
+        </div>
+    </div>
+
+    
+    <!-- audio --> 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.7.77/Tone.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
